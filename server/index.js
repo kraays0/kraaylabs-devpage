@@ -66,9 +66,13 @@ async function saveToolZip(buffer, fileName) {
 app.use(cors({
   origin: CLIENT_URL,
   credentials: true,
-  exposedHeaders: ['Content-Disposition']
+  exposedHeaders: ['Content-Disposition'],
+  methods: ['GET', 'POST', 'OPTIONS'],
+  allowedHeaders: ['Content-Type', 'Authorization']
 }));
 app.use(express.json());
+app.set('trust proxy', 1)
+
 app.use(session({
   name: 'kraaylabs.sid',
   secret: process.env.SESSION_SECRET || 'dev_secret_change_me',
@@ -80,7 +84,7 @@ app.use(session({
     secure: true,
     maxAge: 1000 * 60 * 60 * 24 * 7
   }
-}))
+}));
 
 app.get('/api/tools/download/:id', async (req, res) => {
   try {
