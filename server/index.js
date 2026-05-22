@@ -76,11 +76,11 @@ app.use(session({
   saveUninitialized: false,
   cookie: {
     httpOnly: true,
-    sameSite: 'lax',
-    secure: false,
+    sameSite: 'none',
+    secure: true,
     maxAge: 1000 * 60 * 60 * 24 * 7
   }
-}));
+}))
 
 app.get('/api/tools/download/:id', async (req, res) => {
   try {
