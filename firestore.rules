@@ -1,0 +1,8 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /kraaylabsUsers/{uid} {
+      allow read, write: if false; // Bu collection server Firebase Admin SDK ile yazılır. Client direkt dokunmasın.
+    }
+  }
+}

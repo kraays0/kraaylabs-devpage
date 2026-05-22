@@ -1,0 +1,22 @@
+{
+  "name": "kraaylabs-devpage-server",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.17",
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "firebase-admin": "^13.0.2",
+    "fs-extra": "^11.3.5",
+    "multer": "^2.1.1",
+    "sharp": "^0.34.5"
+  }
+}
