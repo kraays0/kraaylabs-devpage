@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Bot, Code2, LogOut, ShieldCheck, TerminalSquare, Car, Package, Languages } from 'lucide-react';
 import './style.css';
 
-const API = 'http://localhost:3001';
+const API = 'https://kraaylabs-api.onrender.com';
 
 function Login() {
   const params = new URLSearchParams(window.location.search);

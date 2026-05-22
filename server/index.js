@@ -74,6 +74,7 @@ app.use(express.json());
 app.set('trust proxy', 1)
 
 app.use(session({
+  proxy: true,
   name: 'kraaylabs.sid',
   secret: process.env.SESSION_SECRET || 'dev_secret_change_me',
   resave: false,
